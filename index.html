@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sayra</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Inter:wght@300;400;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Floating UI -->
+    <button id="music-toggle" class="glass-btn">🎵 Play</button>
+    <div id="moon-icon">🌙</div>
+
+    <!-- Section 1: Loading Screen -->
+    <div id="loading-screen">
+        <div class="stars-bg"></div>
+        <div class="loading-content">
+            <div class="glow-ring"></div>
+            <p id="loading-text">Preparing something special...</p>
+        </div>
+    </div>
+
+    <!-- Section 2: Welcome Screen -->
+    <section id="welcome-screen" class="hidden">
+        <div class="welcome-content">
+            <h1 id="welcome-title">✨ Happy Birthday Sayra ✨</h1>
+            <p>Someone made something special just for you.</p>
+            <button id="open-surprise" class="glow-button">💙 Open Your Surprise</button>
+        </div>
+    </section>
+
+    <!-- Main Website (Hidden initially) -->
+    <main id="main-content" class="hidden">
+        
+        <!-- Section 3: Hero Page -->
+        <section id="hero" class="observe-section">
+            <div class="hero-bg"></div>
+            <div class="hero-content glass-panel">
+                <h1 class="hero-title">Happy Birthday<br><span>Sayra</span> <span id="hero-cake">🎂</span>💙</h1>
+                <h2 class="hero-subtitle">My Mahila Mitra</h2>
+                <h3 class="hero-sub-subtitle">My Bestie</h3>
+                <p class="hero-text">Thank you for coming into my life.</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Photo Showcase -->
+        <section id="showcase" class="observe-section">
+            <h2 class="section-title">Beautiful Memories</h2>
+            <div class="gallery-grid">
+                <div class="glass-card photo-card"><img src="photo1.png" alt="Memory 1"></div>
+                <div class="glass-card photo-card"><img src="photo2.png" alt="Memory 2"></div>
+                <div class="glass-card photo-card"><img src="photo3.png" alt="Memory 3"></div>
+                <div class="glass-card photo-card"><img src="photo4.png" alt="Memory 4"></div>
+                <div class="glass-card photo-card"><img src="photo5.png" alt="Memory 5"></div>
+                <div class="glass-card photo-card"><img src="photo6.png" alt="Memory 6"></div>
+                <div class="glass-card photo-card"><img src="photo7.png" alt="Memory 7"></div>
+                <div class="glass-card photo-card"><img src="photo8.png" alt="Memory 8"></div>
+            </div>
+        </section>
+
+        <!-- Fullscreen Modal -->
+        <div id="photo-modal" class="hidden">
+            <span class="close-modal">&times;</span>
+            <button class="modal-nav prev">&lt;</button>
+            <img id="modal-img" src="" alt="Fullscreen Memory">
+            <button class="modal-nav next">&gt;</button>
+        </div>
+
+        <!-- Section 5: Photo Slideshow -->
+        <section id="slideshow" class="observe-section">
+            <div class="slideshow-container glass-panel">
+                <img id="slide-img" src="photo1.png" alt="Slideshow">
+                <p id="slide-quote" class="cute-font">Every moment is special.</p>
+            </div>
+        </section>
+
+        <!-- Section 6: Memory Timeline -->
+        <section id="timeline" class="observe-section">
+            <h2 class="section-title">🌸 Our Little Journey 🌸</h2>
+            <div class="timeline-container">
+                <div class="timeline-item observe-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>✨ The Day We Met</h3>
+                        <p>I never imagined that one random conversation would become one of the best parts of my life.</p>
+                    </div>
+                </div>
+                <div class="timeline-item observe-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>🤍 Becoming Friends</h3>
+                        <p>Every conversation slowly turned into comfort.</p>
+                    </div>
+                </div>
+                <div class="timeline-item observe-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>💙 Becoming Best Friends</h3>
+                        <p>Some friendships take years. Ours became special within days.</p>
+                    </div>
+                </div>
+                <div class="timeline-item observe-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>🌼 Endless Laughs</h3>
+                        <p>Every chat left behind another beautiful memory.</p>
+                    </div>
+                </div>
+                <div class="timeline-item observe-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content glass-card">
+                        <h3>🎂 Today</h3>
+                        <p>And today is your special day.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Why You Are Special -->
+        <section id="special" class="observe-section">
+            <h2 class="section-title">Why You Are Special</h2>
+            <div class="special-grid">
+                <div class="glass-card feature-card"><h3>💙 Kind Heart</h3></div>
+                <div class="glass-card feature-card"><h3>🌸 Caring Nature</h3></div>
+                <div class="glass-card feature-card"><h3>😊 Beautiful Smile</h3></div>
+                <div class="glass-card feature-card"><h3>🤍 Respectful Personality</h3></div>
+                <div class="glass-card feature-card"><h3>✨ Sweet Soul</h3></div>
+                <div class="glass-card feature-card"><h3>🌈 Amazing Friend</h3></div>
+                <div class="glass-card feature-card"><h3>💫 Supportive</h3></div>
+                <div class="glass-card feature-card"><h3>🎀 Precious</h3></div>
+            </div>
+        </section>
+
+        <!-- Section 8: Secret Letter -->
+        <section id="letter-section" class="observe-section">
+            <div id="envelope" class="glass-panel">
+                <div class="envelope-flap"></div>
+                <h3 id="envelope-text">💌 Open Letter</h3>
+                <div id="letter-paper" class="cute-font">
+                    Dear Sayra,<br><br>
+                    Thank you for being such an incredible part of my life. Your kindness, your laugh, and your genuine soul make everything brighter. I am so lucky to call you my best friend. Keep shining forever.<br><br>
+                    Happy Birthday! 💙
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 9: Compliment Machine -->
+        <section id="compliments" class="observe-section">
+            <h2 class="section-title">Just For You</h2>
+            <button id="compliment-btn" class="glow-button">✨ Click for a Surprise</button>
+            <p id="compliment-display" class="glass-panel cute-font hidden"></p>
+        </section>
+
+        <!-- Section 10: Best Photo Spotlight -->
+        <section id="spotlight" class="observe-section">
+            <div class="spotlight-frame glass-panel">
+                <div class="glow-bg"></div>
+                <img src="photo1.png" alt="Favorite Smile">
+                <p class="caption cute-font">"My Favorite Smile."</p>
+            </div>
+        </section>
+
+        <!-- Section 11: Interactive Heart Wall (Triggered by JS clicks) -->
+        <section id="heart-wall" class="observe-section">
+            <h2 class="section-title">Tap Anywhere for Magic</h2>
+            <p style="text-align:center; color: var(--baby-blue);">(Click around the screen!)</p>
+        </section>
+
+        <!-- Section 12: Digital Gift Box -->
+        <section id="gift-section" class="observe-section">
+            <div id="gift-box" class="glass-card">
+                <div class="lid">🎀</div>
+                <div class="box-body">🎁</div>
+                <div id="gift-message" class="hidden">
+                    <h2>🎂 Happy Birthday Sayra 🎂</h2>
+                    <p>You deserve all the happiness in the world.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 13: Birthday Wishes Wall -->
+        <section id="wishes" class="observe-section">
+            <h2 class="section-title">Wishes For You</h2>
+            <div id="wishes-container" class="wishes-grid"></div>
+        </section>
+
+        <!-- Section 15: Firework Show -->
+        <section id="fireworks-section" class="observe-section">
+            <canvas id="fireworks-canvas"></canvas>
+            <div class="fireworks-text">Let's Celebrate! 🎉</div>
+        </section>
+
+        <!-- Section 16: Final Message -->
+        <section id="final-message" class="observe-section">
+            <div class="glass-panel final-card">
+                <h2>💙 Happy Birthday Once Again 💙</h2>
+                <div id="final-text-container">
+                    <p class="reveal-text">Thank you for being such a wonderful friend.</p>
+                    <p class="reveal-text">I hope this birthday brings you endless happiness, unforgettable memories, good health, success, and countless reasons to smile.</p>
+                    <p class="reveal-text">Never stop being the amazing person you are.</p>
+                    <p class="reveal-text">Keep shining, keep smiling, and keep making the world brighter just by being yourself.</p>
+                    <p class="reveal-text">Happy Birthday, Sayra. 🎂🌸</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 17: Ending Screen -->
+        <footer id="ending" class="observe-section">
+            <p>✨ Made with lots of effort, appreciation, and friendship. ✨</p>
+            <p class="footer-highlight">For My Mahila Mitra 💙</p>
+            <p>Happy Birthday, Sayra.</p>
+            <p class="infinity">∞ Best Friends Forever ∞</p>
+        </footer>
+    </main>
+
+    <!-- Global Effects Container -->
+    <div id="balloons-container"></div>
+    <div id="particles-container"></div>
+    <script src="script.js"></script>
+</body>
+</html>
